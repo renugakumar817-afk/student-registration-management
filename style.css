@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #e9eef8; background: #0b1220; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; background: radial-gradient(circle at 80% 0%, #1b2440 0, #0b1220 38rem); }
+button, input, select { font: inherit; }
+.topbar { height: 76px; border-bottom: 1px solid #253149; display: flex; align-items: center; justify-content: space-between; padding: 0 max(6vw, 24px); background: rgba(10,17,31,.78); }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #f5f7ff; font: 800 20px Manrope, sans-serif; letter-spacing: -.6px; }
+.brand-mark { width: 36px; height: 36px; border-radius: 11px; display: grid; place-items: center; color: #fff; background: linear-gradient(135deg,#7668f5,#3b9de8); }
+.top-label, .eyebrow { color: #8e9bb4; font-size: 10px; letter-spacing: 1.5px; font-weight: 800; }
+.main-content { max-width: 1180px; padding: 44px 24px 24px; margin: auto; }
+.welcome { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+.welcome h1 { font: 800 clamp(28px,4vw,40px) Manrope,sans-serif; letter-spacing: -1.8px; margin: 8px 0; }
+.welcome h1 span { color: #9d9aff; }
+.subtitle { color: #9ba8bd; margin: 0; font-size: 14px; }
+.welcome-icon { width: 66px; height: 66px; display: grid; place-items: center; border: 1px solid #45427e; border-radius: 20px; color: #aaa6ff; background: #252448; }
+.stats-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-bottom: 22px; }
+.stat-card, .panel { border: 1px solid #293650; background: rgba(19,29,48,.88); border-radius: 17px; }
+.stat-card { padding: 18px; display: flex; gap: 13px; align-items: center; }
+.stat-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; }
+.purple { color: #b7aaff; background: #302b58; } .blue { color: #86c5ff; background: #203b59; } .green { color: #8be1bd; background: #1d453f; }
+.stat-card p { color: #9ba8bd; margin: 0 0 3px; font-size: 12px; } .stat-card strong { font: 800 22px Manrope,sans-serif; }
+.content-grid { display: grid; grid-template-columns: minmax(280px, .82fr) minmax(0,1.5fr); gap: 18px; align-items: start; }
+.panel { padding: 22px; }
+.form-heading, .records-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.eyebrow { margin: 0 0 6px; }
+h2 { font: 800 19px Manrope,sans-serif; margin: 0; letter-spacing: -.4px; }
+.student-form label { display: block; font-size: 12px; color: #c2ccdc; font-weight: 700; margin: 14px 0 7px; }
+.student-form input, .student-form select, .search-box input { width: 100%; outline: none; border: 1px solid #34425b; background: #0d1728; color: #e9eef8; border-radius: 9px; padding: 11px 12px; font-size: 13px; }
+.student-form input:focus, .student-form select:focus, .search-box:focus-within { border-color: #8b83ff; box-shadow: 0 0 0 3px #8278ff1a; }
+.student-form input::placeholder, .search-box input::placeholder { color: #65738b; }
+.input-wrap { display: flex; align-items: center; gap: 8px; padding-left: 11px; border: 1px solid #34425b; border-radius: 9px; background: #0d1728; color: #7f8ba2; }
+.input-wrap:focus-within { border-color: #8b83ff; } .input-wrap input { border: 0; box-shadow: none; padding-left: 0; }
+.error { color: #ff8e9d; display: block; margin-top: 5px; font-size: 11px; }
+.primary-button { border: 0; color: white; background: linear-gradient(100deg,#6e63e9,#4b8fe9); border-radius: 10px; font-weight: 800; padding: 12px 16px; display: flex; align-items: center; justify-content: center; gap: 8px; cursor: pointer; }
+.form-submit { width: 100%; margin-top: 22px; }
+.cancel-button { width: 100%; background: transparent; color: #b5bfd0; border: 0; padding: 10px; cursor: pointer; }
+.count-pill { font-size: 11px; color: #b9b4ff; background: #302d59; border: 1px solid #4a4580; border-radius: 30px; padding: 6px 10px; }
+.search-box { display: flex; align-items: center; gap: 9px; padding: 0 12px; background: #0d1728; color: #8492aa; border: 1px solid #34425b; border-radius: 10px; }
+.search-box input { border: 0; padding-left: 0; background: transparent; box-shadow: none !important; }
+.student-list { display: grid; gap: 10px; margin-top: 15px; }
+.student-card { display: flex; align-items: center; gap: 12px; padding: 14px 12px; border: 1px solid #293650; background: #111d30; border-radius: 12px; }
+.avatar { flex: 0 0 40px; height: 40px; border-radius: 13px; display: grid; place-items: center; color: #d2ceff; background: #39345f; font-weight: 800; font-size: 12px; }
+.student-info { min-width: 0; flex: 1; }
+.student-info h3 { margin: 0 0 3px; font-size: 13px; color: #f2f5fc; }
+.student-info p { margin: 0 0 8px; color: #8f9db4; font-size: 11px; overflow-wrap: anywhere; }
+.student-meta { display: flex; flex-wrap: wrap; gap: 6px 12px; color: #9daac0; font-size: 10px; }
+.student-meta span { display: inline-flex; align-items: center; gap: 3px; }
+.actions { display: flex; gap: 5px; }
+.icon-button { border: 1px solid #34425b; background: #17243a; color: #b9c6dc; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 8px; cursor: pointer; }
+.icon-button.edit:hover { color: #a9a3ff; border-color: #7770d6; } .icon-button.delete:hover { color: #ff8e9d; border-color: #a34e65; }
+.empty-state { text-align: center; padding: 38px 10px; color: #8290a8; }
+.empty-state svg { color: #8e87ef; } .empty-state h3 { color: #e3e9f4; font-size: 15px; margin: 10px 0 5px; } .empty-state p { font-size: 12px; margin: 0; }
+footer { text-align: center; color: #687790; font-size: 11px; padding: 28px 0 8px; }
+@media (max-width: 780px) { .content-grid { grid-template-columns: 1fr; } .main-content { padding-top: 30px; } }
+@media (max-width: 520px) { .top-label { display: none; } .stats-grid { grid-template-columns: 1fr; gap: 9px; } .stat-card { padding: 12px 15px; } .welcome-icon { width: 52px; height: 52px; } .panel { padding: 17px; } .student-card { align-items: flex-start; flex-wrap: wrap; } .actions { margin-left: auto; } }
